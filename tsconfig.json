@@ -33,5 +33,5 @@
 		}
 	},
 	"include": ["src/**/*", "**/*.d.ts"],
-	"exclude": ["node_modules", "dist", "coverage"]
+	"exclude": ["node_modules", "dist", "coverage", "custom-logs", "temp-absolute-logs", "logs"]
 }
